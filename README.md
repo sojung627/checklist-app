@@ -1,8 +1,10 @@
+
 # 체크리스트 | Check List App
 
 **Flutter와 Dart를 활용한 모바일 일정 및 할 일 관리 앱**
 
-![체크리스트 앱 메인 화면](docs/images/CheckList_main.png)
+
+<img src="docs/images/CheckList_main.png" alt="체크리스트 앱 메인 화면" width="200">
 
 - 프로젝트 유형: 개인 모바일 앱 개발 프로젝트
 - 개발 범위: 모바일 UI → 할 일 관리 → 드래그 앤 드롭 → 로컬 데이터 저장
